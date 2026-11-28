@@ -1,38 +1,38 @@
 {
   "legislatura": "XVII",
   "inicioLegislatura": "2025-06-03",
-  "geradoEm": "2026-11-26T15:26:20.659Z",
-  "recolhidoEm": "2026-11-26T15:25:16.734Z",
+  "geradoEm": "2026-11-28T14:18:43.186Z",
+  "recolhidoEm": "2026-11-28T14:17:24.170Z",
   "fontes": {
     "informacaoBase": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAInformacaoBase.aspx",
       "ficheiro": "InformacaoBaseXVII_json.txt",
-      "bytes": 565880,
-      "recolhidoEm": "2026-11-26T15:25:22.766Z"
+      "bytes": 566037,
+      "recolhidoEm": "2026-11-28T14:17:28.683Z"
     },
     "registoBiografico": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DARegistoBiografico.aspx",
       "ficheiro": "RegistoBiograficoXVII_json.txt",
-      "bytes": 745291,
-      "recolhidoEm": "2026-11-26T15:25:26.221Z"
+      "bytes": 744920,
+      "recolhidoEm": "2026-11-28T14:17:32.876Z"
     },
     "atividadeDeputado": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAatividadeDeputado.aspx",
       "ficheiro": "AtividadeDeputadoXVII_json.txt",
-      "bytes": 48071883,
-      "recolhidoEm": "2026-11-26T15:25:47.776Z"
+      "bytes": 48391440,
+      "recolhidoEm": "2026-11-28T14:18:04.129Z"
     },
     "orgaos": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAComposicaoOrgaos.aspx",
       "ficheiro": "OrgaoComposicaoXVII_json.txt",
-      "bytes": 5481511,
-      "recolhidoEm": "2026-11-26T15:25:52.751Z"
+      "bytes": 5517197,
+      "recolhidoEm": "2026-11-28T14:18:10.218Z"
     },
     "iniciativas": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx",
       "ficheiro": "IniciativasXVII_json.txt",
-      "bytes": 104625006,
-      "recolhidoEm": "2026-11-26T15:26:16.485Z"
+      "bytes": 103980018,
+      "recolhidoEm": "2026-11-28T14:18:39.183Z"
     }
   },
   "grupos": [
@@ -170,24 +170,24 @@
   "contagens": {
     "deputadosNaLegislatura": 271,
     "emFuncoes": 230,
-    "reunioesPlenario": 133,
-    "registosPresenca": 30590,
-    "iniciativas": 2372,
+    "reunioesPlenario": 134,
+    "registosPresenca": 30820,
+    "iniciativas": 2414,
     "votacoesPlenario": 2340,
     "nomesEmVotacoes": 142,
     "desviosLigados": 142
   },
   "factos": {
-    "mulheres": 82,
-    "homens": 148,
-    "idadeMedia": 50.6,
+    "mulheres": 81,
+    "homens": 149,
+    "idadeMedia": 50.5,
     "idadeMin": 22,
     "idadeMax": 78,
     "comIdade": 229,
     "profissoes": [
       {
         "nome": "Advogado(a)",
-        "n": 28
+        "n": 27
       },
       {
         "nome": "Professor(a)",
@@ -240,7 +240,7 @@
       "digital": 35
     },
     "perguntasRequerimentos": 4371,
-    "intervencoes": 7545,
-    "ultimaReuniao": "2026-11-24"
+    "intervencoes": 7565,
+    "ultimaReuniao": "2026-11-25"
   }
 }
