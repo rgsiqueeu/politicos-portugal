@@ -1,38 +1,38 @@
 {
   "legislatura": "XVII",
   "inicioLegislatura": "2025-06-03",
-  "geradoEm": "2026-11-28T14:18:43.186Z",
-  "recolhidoEm": "2026-11-28T14:17:24.170Z",
+  "geradoEm": "2026-12-01T23:58:47.392Z",
+  "recolhidoEm": "2026-12-01T23:57:46.769Z",
   "fontes": {
     "informacaoBase": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAInformacaoBase.aspx",
       "ficheiro": "InformacaoBaseXVII_json.txt",
       "bytes": 566037,
-      "recolhidoEm": "2026-11-28T14:17:28.683Z"
+      "recolhidoEm": "2026-12-01T23:57:51.310Z"
     },
     "registoBiografico": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DARegistoBiografico.aspx",
       "ficheiro": "RegistoBiograficoXVII_json.txt",
       "bytes": 744920,
-      "recolhidoEm": "2026-11-28T14:17:32.876Z"
+      "recolhidoEm": "2026-12-01T23:57:54.996Z"
     },
     "atividadeDeputado": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAatividadeDeputado.aspx",
       "ficheiro": "AtividadeDeputadoXVII_json.txt",
-      "bytes": 48391440,
-      "recolhidoEm": "2026-11-28T14:18:04.129Z"
+      "bytes": 48483549,
+      "recolhidoEm": "2026-12-01T23:58:08.815Z"
     },
     "orgaos": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAComposicaoOrgaos.aspx",
       "ficheiro": "OrgaoComposicaoXVII_json.txt",
-      "bytes": 5517197,
-      "recolhidoEm": "2026-11-28T14:18:10.218Z"
+      "bytes": 5517303,
+      "recolhidoEm": "2026-12-01T23:58:14.579Z"
     },
     "iniciativas": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx",
       "ficheiro": "IniciativasXVII_json.txt",
-      "bytes": 103980018,
-      "recolhidoEm": "2026-11-28T14:18:39.183Z"
+      "bytes": 104788887,
+      "recolhidoEm": "2026-12-01T23:58:44.239Z"
     }
   },
   "grupos": [
@@ -172,7 +172,7 @@
     "emFuncoes": 230,
     "reunioesPlenario": 134,
     "registosPresenca": 30820,
-    "iniciativas": 2414,
+    "iniciativas": 2426,
     "votacoesPlenario": 2340,
     "nomesEmVotacoes": 142,
     "desviosLigados": 142
@@ -239,7 +239,7 @@
       "defesa": 73,
       "digital": 35
     },
-    "perguntasRequerimentos": 4371,
+    "perguntasRequerimentos": 4405,
     "intervencoes": 7565,
     "ultimaReuniao": "2026-11-25"
   }
