@@ -1,38 +1,38 @@
 {
   "legislatura": "XVII",
   "inicioLegislatura": "2025-06-03",
-  "geradoEm": "2026-12-01T23:58:47.392Z",
-  "recolhidoEm": "2026-12-01T23:57:46.769Z",
+  "geradoEm": "2026-12-03T05:10:56.966Z",
+  "recolhidoEm": "2026-12-03T05:10:14.055Z",
   "fontes": {
     "informacaoBase": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAInformacaoBase.aspx",
       "ficheiro": "InformacaoBaseXVII_json.txt",
       "bytes": 566037,
-      "recolhidoEm": "2026-12-01T23:57:51.310Z"
+      "recolhidoEm": "2026-12-03T05:10:19.150Z"
     },
     "registoBiografico": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DARegistoBiografico.aspx",
       "ficheiro": "RegistoBiograficoXVII_json.txt",
-      "bytes": 744920,
-      "recolhidoEm": "2026-12-01T23:57:54.996Z"
+      "bytes": 745613,
+      "recolhidoEm": "2026-12-03T05:10:23.839Z"
     },
     "atividadeDeputado": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAatividadeDeputado.aspx",
       "ficheiro": "AtividadeDeputadoXVII_json.txt",
-      "bytes": 48483549,
-      "recolhidoEm": "2026-12-01T23:58:08.815Z"
+      "bytes": 48241652,
+      "recolhidoEm": "2026-12-03T05:10:42.031Z"
     },
     "orgaos": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAComposicaoOrgaos.aspx",
       "ficheiro": "OrgaoComposicaoXVII_json.txt",
-      "bytes": 5517303,
-      "recolhidoEm": "2026-12-01T23:58:14.579Z"
+      "bytes": 5518178,
+      "recolhidoEm": "2026-12-03T05:10:48.010Z"
     },
     "iniciativas": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx",
       "ficheiro": "IniciativasXVII_json.txt",
-      "bytes": 104788887,
-      "recolhidoEm": "2026-12-01T23:58:44.239Z"
+      "bytes": 4607786,
+      "recolhidoEm": "2026-12-03T05:10:53.219Z"
     }
   },
   "grupos": [
@@ -172,10 +172,10 @@
     "emFuncoes": 230,
     "reunioesPlenario": 134,
     "registosPresenca": 30820,
-    "iniciativas": 2426,
-    "votacoesPlenario": 2340,
-    "nomesEmVotacoes": 142,
-    "desviosLigados": 142
+    "iniciativas": 266,
+    "votacoesPlenario": 117,
+    "nomesEmVotacoes": 1,
+    "desviosLigados": 1
   },
   "factos": {
     "mulheres": 81,
@@ -219,28 +219,28 @@
       }
     ],
     "comProfissao": 229,
-    "votacoesAprovadas": 1407,
-    "votacoesUnanimes": 337,
+    "votacoesAprovadas": 53,
+    "votacoesUnanimes": 13,
     "votacoesPorTema": {
-      "saude": 228,
-      "educacao": 223,
-      "habitacao": 91,
-      "seguranca": 171,
-      "trabalho": 172,
-      "impostos": 246,
-      "ambiente": 146,
-      "energia": 71,
-      "transportes": 97,
-      "agricultura": 36,
-      "social": 254,
-      "igualdade": 172,
-      "cultura": 69,
-      "estado": 213,
-      "defesa": 73,
-      "digital": 35
+      "saude": 19,
+      "educacao": 7,
+      "habitacao": 17,
+      "seguranca": 4,
+      "trabalho": 7,
+      "impostos": 30,
+      "ambiente": 6,
+      "energia": 13,
+      "transportes": 2,
+      "agricultura": 0,
+      "social": 14,
+      "igualdade": 11,
+      "cultura": 8,
+      "estado": 8,
+      "defesa": 0,
+      "digital": 1
     },
-    "perguntasRequerimentos": 4405,
-    "intervencoes": 7565,
+    "perguntasRequerimentos": 4433,
+    "intervencoes": 7283,
     "ultimaReuniao": "2026-11-25"
   }
 }
