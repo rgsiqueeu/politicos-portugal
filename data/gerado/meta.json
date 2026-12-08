@@ -1,38 +1,38 @@
 {
   "legislatura": "XVII",
   "inicioLegislatura": "2025-06-03",
-  "geradoEm": "2026-12-05T14:28:47.572Z",
-  "recolhidoEm": "2026-12-05T14:27:49.763Z",
+  "geradoEm": "2026-12-08T16:50:59.032Z",
+  "recolhidoEm": "2026-12-08T16:49:49.477Z",
   "fontes": {
     "informacaoBase": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAInformacaoBase.aspx",
       "ficheiro": "InformacaoBaseXVII_json.txt",
       "bytes": 566037,
-      "recolhidoEm": "2026-12-05T14:28:02.062Z"
+      "recolhidoEm": "2026-12-08T16:49:54.811Z"
     },
     "registoBiografico": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DARegistoBiografico.aspx",
       "ficheiro": "RegistoBiograficoXVII_json.txt",
-      "bytes": 2,
-      "recolhidoEm": "2026-12-05T14:28:10.910Z"
+      "bytes": 745732,
+      "recolhidoEm": "2026-12-08T16:49:58.384Z"
     },
     "atividadeDeputado": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAatividadeDeputado.aspx",
       "ficheiro": "AtividadeDeputadoXVII_json.txt",
-      "bytes": 25948701,
-      "recolhidoEm": "2026-12-05T14:28:29.891Z"
+      "bytes": 48508668,
+      "recolhidoEm": "2026-12-08T16:50:23.491Z"
     },
     "orgaos": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAComposicaoOrgaos.aspx",
       "ficheiro": "OrgaoComposicaoXVII_json.txt",
-      "bytes": 5610655,
-      "recolhidoEm": "2026-12-05T14:28:40.001Z"
+      "bytes": 5613791,
+      "recolhidoEm": "2026-12-08T16:50:31.680Z"
     },
     "iniciativas": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx",
       "ficheiro": "IniciativasXVII_json.txt",
-      "bytes": 5537242,
-      "recolhidoEm": "2026-12-05T14:28:45.327Z"
+      "bytes": 105680263,
+      "recolhidoEm": "2026-12-08T16:50:54.825Z"
     }
   },
   "grupos": [
@@ -172,42 +172,75 @@
     "emFuncoes": 230,
     "reunioesPlenario": 137,
     "registosPresenca": 31510,
-    "iniciativas": 282,
-    "votacoesPlenario": 122,
-    "nomesEmVotacoes": 1,
-    "desviosLigados": 1
+    "iniciativas": 2475,
+    "votacoesPlenario": 2396,
+    "nomesEmVotacoes": 142,
+    "desviosLigados": 142
   },
   "factos": {
-    "mulheres": 0,
-    "homens": 0,
-    "idadeMedia": null,
-    "idadeMin": null,
-    "idadeMax": null,
-    "comIdade": 0,
-    "profissoes": [],
-    "comProfissao": 0,
-    "votacoesAprovadas": 54,
-    "votacoesUnanimes": 13,
+    "mulheres": 81,
+    "homens": 149,
+    "idadeMedia": 50.6,
+    "idadeMin": 22,
+    "idadeMax": 78,
+    "comIdade": 229,
+    "profissoes": [
+      {
+        "nome": "Advogado(a)",
+        "n": 27
+      },
+      {
+        "nome": "Professor(a)",
+        "n": 12
+      },
+      {
+        "nome": "Jurista",
+        "n": 11
+      },
+      {
+        "nome": "Economista",
+        "n": 10
+      },
+      {
+        "nome": "Empresário(a)",
+        "n": 9
+      },
+      {
+        "nome": "Gestor(a)",
+        "n": 7
+      },
+      {
+        "nome": "Deputado(a)",
+        "n": 5
+      },
+      {
+        "nome": "Professor Universitário",
+        "n": 4
+      }
+    ],
+    "comProfissao": 229,
+    "votacoesAprovadas": 1429,
+    "votacoesUnanimes": 342,
     "votacoesPorTema": {
-      "saude": 24,
-      "educacao": 7,
-      "habitacao": 17,
-      "seguranca": 4,
-      "trabalho": 7,
-      "impostos": 30,
-      "ambiente": 6,
-      "energia": 13,
-      "transportes": 2,
-      "agricultura": 0,
-      "social": 14,
-      "igualdade": 11,
-      "cultura": 8,
-      "estado": 9,
-      "defesa": 0,
-      "digital": 1
+      "saude": 236,
+      "educacao": 223,
+      "habitacao": 91,
+      "seguranca": 173,
+      "trabalho": 191,
+      "impostos": 248,
+      "ambiente": 150,
+      "energia": 75,
+      "transportes": 97,
+      "agricultura": 43,
+      "social": 254,
+      "igualdade": 177,
+      "cultura": 71,
+      "estado": 214,
+      "defesa": 73,
+      "digital": 48
     },
-    "perguntasRequerimentos": 3507,
-    "intervencoes": 3979,
+    "perguntasRequerimentos": 4474,
+    "intervencoes": 7653,
     "ultimaReuniao": "2026-12-04"
   }
 }
