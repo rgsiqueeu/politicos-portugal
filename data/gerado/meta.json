@@ -1,38 +1,38 @@
 {
   "legislatura": "XVII",
   "inicioLegislatura": "2025-06-03",
-  "geradoEm": "2026-12-08T16:50:59.032Z",
-  "recolhidoEm": "2026-12-08T16:49:49.477Z",
+  "geradoEm": "2026-12-09T19:04:26.910Z",
+  "recolhidoEm": "2026-12-09T19:03:29.491Z",
   "fontes": {
     "informacaoBase": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAInformacaoBase.aspx",
       "ficheiro": "InformacaoBaseXVII_json.txt",
       "bytes": 566037,
-      "recolhidoEm": "2026-12-08T16:49:54.811Z"
+      "recolhidoEm": "2026-12-09T19:03:35.634Z"
     },
     "registoBiografico": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DARegistoBiografico.aspx",
       "ficheiro": "RegistoBiograficoXVII_json.txt",
       "bytes": 745732,
-      "recolhidoEm": "2026-12-08T16:49:58.384Z"
+      "recolhidoEm": "2026-12-09T19:03:39.706Z"
     },
     "atividadeDeputado": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAatividadeDeputado.aspx",
       "ficheiro": "AtividadeDeputadoXVII_json.txt",
-      "bytes": 48508668,
-      "recolhidoEm": "2026-12-08T16:50:23.491Z"
+      "bytes": 49092674,
+      "recolhidoEm": "2026-12-09T19:03:55.186Z"
     },
     "orgaos": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAComposicaoOrgaos.aspx",
       "ficheiro": "OrgaoComposicaoXVII_json.txt",
-      "bytes": 5613791,
-      "recolhidoEm": "2026-12-08T16:50:31.680Z"
+      "bytes": 5613957,
+      "recolhidoEm": "2026-12-09T19:04:00.308Z"
     },
     "iniciativas": {
       "pagina": "https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx",
       "ficheiro": "IniciativasXVII_json.txt",
-      "bytes": 105680263,
-      "recolhidoEm": "2026-12-08T16:50:54.825Z"
+      "bytes": 106804454,
+      "recolhidoEm": "2026-12-09T19:04:22.724Z"
     }
   },
   "grupos": [
@@ -240,7 +240,7 @@
       "digital": 48
     },
     "perguntasRequerimentos": 4474,
-    "intervencoes": 7653,
+    "intervencoes": 7440,
     "ultimaReuniao": "2026-12-04"
   }
 }
